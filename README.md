@@ -1,11 +1,11 @@
 Chase Utz Cybersecurity Portfolio
 ================================
 
-Welcome to my cybersecurity portfolio.
+Welcome to my cybersecurity portfolio, where I document hands-on security projects, SOC lab development, threat hunting activities, and cybersecurity learning initiatives.
 
 ## About Me
 
-IT professional and aspiring cybersecurity analyst with hands-on experience building and managing a SOC homelab using Splunk Enterprise, Sysmon, Windows Event Logging, and pfSense.
+IT professional and aspiring cybersecurity analyst with hands-on experience building and managing a SOC homelab using Splunk Enterprise, Sysmon, Windows Event Logging, and pfSense. Passionate about threat detection, security monitoring, incident response, and continuous skill development through practical lab environments.
 
 Certifications
 --------------
