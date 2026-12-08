@@ -68,13 +68,13 @@ Process creation events were successfully collected and forwarded to Splunk. Eve
 
 The following search was used to validate that Sysmon events were successfully being collected and ingested into Splunk Enterprise.
 
-![Event Distribution](Screenshots/Event-Distribution.png)
+![Event Distribution](screenshots/event-distribution.png)
 
 ### Process Creation Search Results
 
 Process creation events (Sysmon Event ID 1) were analyzed in Splunk to identify executed processes, command-line activity, parent-child process relationships, and user context.
 
-![Process Creation Search Results](Screenshots/Process-Creation-Search-Results.png)
+![Process Creation Search Results](screenshots/process-creation-search-results.png)
 
 ---
 
