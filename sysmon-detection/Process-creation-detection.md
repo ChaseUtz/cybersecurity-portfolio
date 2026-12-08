@@ -62,16 +62,19 @@ index=sysmon EventCode=1
 Process creation events were successfully collected and forwarded to Splunk. Event details provided visibility into application execution, parent-child process relationships, and user activity.
 
 ---
-
 ## Screenshots
+
+### Event Distribution
+
+The following search was used to validate that Sysmon events were successfully being collected and ingested into Splunk Enterprise.
+
+![Event Distribution](Screenshots/Event-Distribution.png)
 
 ### Process Creation Search Results
 
-![Process Creation Search](screenshots/process-creation-search.png)
+Process creation events (Sysmon Event ID 1) were analyzed in Splunk to identify executed processes, command-line activity, parent-child process relationships, and user context.
 
-### Process Details
-
-![Process Details](screenshots/process-details.png)
+![Process Creation Search Results](Screenshots/Process-Creation-Search-Results.png)
 
 ---
 
