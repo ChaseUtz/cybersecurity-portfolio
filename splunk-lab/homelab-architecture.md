@@ -1,97 +1,76 @@
-<strong># Splunk SOC Homelab Architecture</strong>
+# Splunk SOC Homelab Architecture
 
-<br><br>
-
-<strong>## Overview</strong>
-
-<br><br>
+## Overview
 
 Built a Security Operations Center (SOC) homelab focused on centralized log collection, security monitoring, threat hunting, and incident investigation. The environment utilizes Hyper-V virtualization, Splunk Enterprise, Sysmon, pfSense, Windows, and Linux systems to simulate a real-world enterprise network.
 
-<br><br>
+---
 
-<strong>## Physical Infrastructure</strong>
+## Physical Infrastructure
 
-<br><br>
-
-<strong>### AMD Gaming Desktop</strong>
+### Primary Hyper-V Host
 
 - Windows 11 Pro
-- Hyper-V Virtualization Host
+- Hyper-V Virtualization
+- Hosts multiple SOC lab virtual machines
 - Ubuntu Server running Splunk Enterprise
 
-<br><br>
-
-<strong>### Dell OptiPlex 7020+</strong>
+### Dell OptiPlex 7020+
 
 - Windows 11 Endpoint
 - Sysmon
 - Splunk Universal Forwarder
 
-<br><br>
+### ASUS Access Point
 
-<strong>### ASUS Access Point</strong>
+- Wireless lab connectivity
+- Network access for physical and virtual systems
 
-- Wireless Lab Connectivity
-- Network Access for Physical and Virtual Systems
+---
 
-<br><br>
+## Virtual Infrastructure
 
-<strong>## Virtual Infrastructure (Hyper-V)</strong>
+### pfSense Firewall
 
-<br><br>
+- Network segmentation
+- Firewall rule management
+- NAT configuration
+- Security monitoring
+- Splunk log forwarding
 
-<strong>### pfSense Firewall</strong>
+### Windows 11 Endpoint
 
-- Network Segmentation
-- Firewall Rule Management
-- NAT Configuration
-- Security Monitoring
-- Splunk Log Forwarding
-
-<br><br>
-
-<strong>### Windows 11 Endpoint</strong>
-
-- Endpoint Security Testing
-- Sysmon Event Collection
+- Endpoint security testing
+- Sysmon event collection
 - Splunk Universal Forwarder
 
-<br><br>
+### Ubuntu File Server
 
-<strong>### Ubuntu File Server</strong>
-
-- File Sharing Services
-- Linux Administration
+- File sharing services
+- Linux administration
 - Splunk Universal Forwarder
 
-<br><br>
+### Kali Linux
 
-<strong>### Kali Linux</strong>
-
-- Vulnerability Assessment
-- Security Testing
-- Threat Simulation
+- Vulnerability assessment
+- Security testing
+- Threat simulation
 - Splunk Universal Forwarder
 
-<br><br>
+---
 
-<strong>## Centralized Logging & Monitoring</strong>
+## Centralized Logging & Monitoring
 
-<br><br>
+### Splunk Enterprise Server
 
-<strong>### Splunk Enterprise Server</strong>
+- Security event aggregation
+- Dashboard development
+- SPL query development
+- Threat hunting
+- Incident investigation
+- Alert triage
 
-- Security Event Aggregation
-- Dashboard Development
-- SPL Query Development
-- Threat Hunting
-- Incident Investigation
-- Alert Triage
-
-<br><br>
-
-<strong>### Current Log Sources</strong>
+### Current Log Sources
 
 - pfSense Firewall
 - Windows 11 Physical Endpoint
@@ -99,40 +78,21 @@ Built a Security Operations Center (SOC) homelab focused on centralized log coll
 - Ubuntu File Server
 - Kali Linux
 
-<br><br>
+---
 
-<strong>## Planned Expansion</strong>
+## Security Monitoring Objectives
 
-<br><br>
+- Centralized logging
+- Threat hunting
+- Alert triage
+- Incident response
+- Endpoint monitoring
+- Log correlation
+- Security event analysis
 
-<strong>### Active Directory Environment</strong>
+---
 
-- Windows Server Domain Controller
-- Active Directory Domain Services (AD DS)
-- Group Policy Management
-- Centralized Authentication
-- Windows Event Collection
-- Advanced Security Monitoring
-
-<br><br>
-
-<strong>## Security Monitoring Objectives</strong>
-
-<br><br>
-
-- Centralized Logging
-- Threat Hunting
-- Alert Triage
-- Incident Response
-- Endpoint Monitoring
-- Log Correlation
-- Security Event Analysis
-
-<br><br>
-
-<strong>## Skills Demonstrated</strong>
-
-<br><br>
+## Skills Demonstrated
 
 - Splunk Enterprise Administration
 - SIEM Operations
@@ -147,3 +107,37 @@ Built a Security Operations Center (SOC) homelab focused on centralized log coll
 - Hyper-V Administration
 - Network Segmentation
 - Incident Investigation
+
+---
+
+## Planned Expansion
+
+### Active Directory Environment
+
+- Windows Server 2022 Domain Controller
+- Active Directory Domain Services (AD DS)
+- Group Policy Management
+- Centralized Authentication
+- Windows Event Forwarding (WEF)
+- Advanced Security Monitoring
+- Domain-Joined Windows Endpoints
+
+---
+
+## Lab Architecture
+
+```text
+                    Internet
+                        │
+                    pfSense
+                        │
+      ┌─────────────────┼─────────────────┐
+      │                 │                 │
+Windows 11 VM      Ubuntu File VM     Kali Linux VM
+      │                 │                 │
+      └─────────────────┼─────────────────┘
+                        │
+                Splunk Enterprise
+                        │
+              Dell OptiPlex Endpoint
+```
