@@ -89,15 +89,19 @@ Process creation events (Sysmon Event ID 1) were analyzed in Splunk to identify 
 
 ![Process Creation Search Results](screenshots/process-creation-search-results.png)
 
+### Process Details
+
+Expanded Sysmon Event ID 1 record displaying process execution details, command-line activity, process identifiers, parent-child process relationships, user context, and file hashes.
+
+![Process Details](screenshots/process-details.png)
+
+
 ### Event Distribution
 
 The following search was used to validate that Sysmon events were successfully collected and ingested into Splunk Enterprise. Results show multiple Sysmon event types available for analysis, including process creation events (Event ID 1).
 
 
 ![Event Distribution](screenshots/event-distribution.png)
-=======
-
-
 =======
 
 ---
