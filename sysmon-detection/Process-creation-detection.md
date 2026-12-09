@@ -90,7 +90,7 @@ The following search was used to validate that Sysmon events were successfully b
 
 ![Event Distribution](screenshots/event-distribution.png)
 =======
-![Event Distribution](Screenshots/event-distribution.png)
+
 
 
 ### Process Creation Search Results
@@ -99,7 +99,7 @@ Process creation events (Sysmon Event ID 1) were analyzed in Splunk to identify 
 
 ![Process Creation Search Results](screenshots/process-creation-search-results.png)
 =======
-![Process Creation Search Results](Screenshots/process-creation-search-results.png)
+
 
 ---
 
