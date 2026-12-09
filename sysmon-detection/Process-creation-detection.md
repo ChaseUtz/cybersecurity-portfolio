@@ -87,21 +87,19 @@ Monitoring process creation activity provides visibility into suspicious command
 
 The following search was used to validate that Sysmon events were successfully being collected and ingested into Splunk Enterprise.
 
-<<<<<<< HEAD
+
 ![Event Distribution](screenshots/event-distribution.png)
 =======
 ![Event Distribution](Screenshots/event-distribution.png)
->>>>>>> 9c25be705836d633f892bcef452747c8f60a9b54
+
 
 ### Process Creation Search Results
 
 Process creation events (Sysmon Event ID 1) were analyzed in Splunk to identify executed processes, command-line activity, parent-child process relationships, and user context.
 
-<<<<<<< HEAD
 ![Process Creation Search Results](screenshots/process-creation-search-results.png)
 =======
 ![Process Creation Search Results](Screenshots/process-creation-search-results.png)
->>>>>>> 9c25be705836d633f892bcef452747c8f60a9b54
 
 ---
 
