@@ -85,7 +85,7 @@ Monitoring process creation activity provides visibility into suspicious command
 
 ### Event Distribution
 
-The following search was used to validate that Sysmon events were successfully being collected and ingested into Splunk Enterprise.
+The following search was used to validate that Sysmon events were successfully collected and ingested into Splunk Enterprise. Results show multiple Sysmon event types available for analysis, including process creation events (Event ID 1).
 
 
 ![Event Distribution](screenshots/event-distribution.png)
