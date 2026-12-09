@@ -39,11 +39,9 @@ Captured Fields:
 
 ## Detection Query
 
-```spl
-index=sysmon EventCode=1
+source="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=1
 | stats count by Image
 | sort -count
-```
 
 ---
 
@@ -59,7 +57,28 @@ index=sysmon EventCode=1
 
 ## Findings
 
-Process creation events were successfully collected and forwarded to Splunk. Event details provided visibility into application execution, parent-child process relationships, and user activity.
+Sysmon Event ID 1 successfully captured process creation activity from the monitored Windows endpoint and forwarded the telemetry to Splunk Enterprise.
+
+Analysis of the collected events provided visibility into:
+
+- Executed processes
+- Parent-child process relationships
+- Command-line activity
+- User execution context
+- Process execution trends
+
+This telemetry supports security monitoring, threat hunting, and incident investigation activities.
+
+
+## MITRE ATT&CK Mapping
+
+| Technique | Description |
+|------------|-------------|
+| T1059 | Command and Scripting Interpreter |
+| T1059.001 | PowerShell |
+| T1059.003 | Windows Command Shell |
+
+Monitoring process creation activity provides visibility into suspicious command execution and potential post-compromise behavior.
 
 ---
 ## Screenshots
@@ -85,6 +104,10 @@ Process creation events (Sysmon Event ID 1) were analyzed in Splunk to identify 
 >>>>>>> 9c25be705836d633f892bcef452747c8f60a9b54
 
 ---
+
+## Conclusion
+
+This project demonstrates how Sysmon Event ID 1 can be leveraged with Splunk Enterprise to improve endpoint visibility. By monitoring process creation activity, analysts can investigate executed applications, identify suspicious behavior, and support threat hunting efforts within a SOC environment.
 
 ## Skills Demonstrated
 
