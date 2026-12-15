@@ -2,7 +2,7 @@
 
 ## Overview
 
-This incident report documents the investigation of a PowerShell execution event identified within a Windows endpoint monitored by Splunk and Sysmon in my home SOC lab.
+This incident report documents the investigation of a PowerShell execution event identified on a Windows endpoint monitored by Splunk and Sysmon in my home SOC lab.
 
 The objective was to practice the incident investigation process by analyzing telemetry, validating event details, and documenting findings.
 
@@ -33,32 +33,34 @@ The event was reviewed to determine:
 SPL Query:
 
 ```spl
-index=main EventCode=1 Image="*powershell.exe*
+index=main EventCode=1 Image="*powershell.exe*"
 ```
 
-### Step 2: Review Event Det*ils
+### Step 2: Review Event Details
 
-The event details were examin*d for:
+The event details were examined for:
 
 - Image
 - CommandLine
-- ParentImage*- ProcessId
+- ParentImage
+- ProcessId
 - User
 
-### Step 3: Va*idate Activity
+### Step 3: Validate Activity
 
-The PowerShell pro*ess was determined to be a lab-generated administrative action.
+The PowerShell process was determined to be a lab-generated administrative action.
 
 No malicious behavior was identified.
 
-*# Findings
+## Findings
 
 | Field | Value |
-|---*-----|---------|
+|--------|--------|
 | Process | powershell.exe |
 | Event Type | Sysmon Event ID 1 |
 | Source | Windows Endpoint |
 | Result | Benign Activity |
+
 ## Conclusion
 
 The investigation confirmed that the detected PowerShell execution was legitimate administrative activity generated within the lab environment.
