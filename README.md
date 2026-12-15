@@ -12,7 +12,9 @@ Certifications
 • CySA+
 • Security+
 • A+
-• Google Cybersecurity Certificate
+• TryHackMe SOC1
+• TryHackMe PT1(in progress)
+
 
 Skills
 ------
