@@ -74,8 +74,8 @@ This exercise demonstrates the ability to:
 
 ### Search Results
 
-![Sear*h Results](screenshots/search-results.png)
+![Search Results](screenshots/search-results.png)
 
 ### Event Details
 
-![Even* Details](screenshots/event-detail.png)
+![Event Details](screenshots/event-detail.png)
